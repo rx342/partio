@@ -163,9 +163,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "0468adaa4af22ede35c0df6bdd81e93a9c217733",
-      "url": "https://github.com/NeogitOrg/neogit/archive/0468adaa4af22ede35c0df6bdd81e93a9c217733.tar.gz",
-      "hash": "sha256-oSys3vog5CRLOwZn6ngaXhaBC+03W2KYoP+6NeUL150="
+      "revision": "3e5ed653d095f2c822cf44a6c471229cfa865c91",
+      "url": "https://github.com/NeogitOrg/neogit/archive/3e5ed653d095f2c822cf44a6c471229cfa865c91.tar.gz",
+      "hash": "sha256-Qxlq2RXc+sEB5sRyyO7Cny/8Ed8VAKH3wwPgJJg7dQE="
     },
     "no-neck-pain.nvim": {
       "type": "GitRelease",
@@ -255,10 +255,10 @@
       "version_upper_bound": null,
       "release_prefix": null,
       "submodules": false,
-      "version": "v8.14.0",
-      "revision": "4769b3e0c755498326703509ce1e800093ad7c29",
-      "url": "https://api.github.com/repos/MeanderingProgrammer/render-markdown.nvim/tarball/refs/tags/v8.14.0",
-      "hash": "sha256-pG8lAo4qucIu+gAwrEaK79VkDFTLcuuPBYhq3sg951E="
+      "version": "v8.15.0",
+      "revision": "4e2c3b311331a9e131a57f96d26871776ffd7e94",
+      "url": "https://api.github.com/repos/MeanderingProgrammer/render-markdown.nvim/tarball/refs/tags/v8.15.0",
+      "hash": "sha256-WeUTXJjMt1fLFSLVXT3sG9a3aQLM77dQsdPpLi/kxO0="
     },
     "todo-comments.nvim": {
       "type": "GitRelease",
