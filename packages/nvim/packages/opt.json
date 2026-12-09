@@ -163,9 +163,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "3e5ed653d095f2c822cf44a6c471229cfa865c91",
-      "url": "https://github.com/NeogitOrg/neogit/archive/3e5ed653d095f2c822cf44a6c471229cfa865c91.tar.gz",
-      "hash": "sha256-Qxlq2RXc+sEB5sRyyO7Cny/8Ed8VAKH3wwPgJJg7dQE="
+      "revision": "0c367e58fd263505b97659343bbaa66abc0e6515",
+      "url": "https://github.com/NeogitOrg/neogit/archive/0c367e58fd263505b97659343bbaa66abc0e6515.tar.gz",
+      "hash": "sha256-cChGl68B+W4CJ0aF8bjIKnezW/IvosSB8YsIkRapFXY="
     },
     "no-neck-pain.nvim": {
       "type": "GitRelease",
