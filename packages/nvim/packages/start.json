@@ -118,10 +118,10 @@
       "version_upper_bound": null,
       "release_prefix": null,
       "submodules": false,
-      "version": "v2.31.0",
-      "revision": "e6fd58c82f2f3fcddd3fe81703d47d6d48fc7b9f",
-      "url": "https://api.github.com/repos/folke/snacks.nvim/tarball/refs/tags/v2.31.0",
-      "hash": "sha256-NSoZQajyYFGIUCLD1m6FRPgKRsyJSM0IWygg1ofZZBs="
+      "version": "v2.32.0",
+      "revision": "e620d0144be6c3fba16026e94a98d4a56d56f1d1",
+      "url": "https://api.github.com/repos/folke/snacks.nvim/tarball/refs/tags/v2.32.0",
+      "hash": "sha256-N51wrhRFnQRDo7f99I8kY/8E6yOdNIq1Q0HRPjnc2gU="
     },
     "tokyonight.nvim": {
       "type": "GitRelease",
