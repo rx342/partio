@@ -73,6 +73,7 @@ mnw.lib.wrap pkgs {
         fileset = lib.fileset.unions [
           ../lua
           ../after
+          ../lsp
         ];
       };
     };

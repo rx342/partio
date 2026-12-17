@@ -20,6 +20,8 @@ return {
       git = { enabled = true },
       toggle = { enabled = true },
     })
+
+    Snacks.toggle.diagnostics():map("<leader>cd")
   end,
   keys = {
     {
@@ -84,6 +86,20 @@ return {
         Snacks.picker.search_history()
       end,
       desc = "search history",
+    },
+    {
+      "grr",
+      function()
+        Snacks.picker.lsp_references()
+      end,
+      desc = "[G]o to [R]efe[R]ences",
+    },
+    {
+      "gri",
+      function()
+        Snacks.picker.lsp_implementations()
+      end,
+      desc = "[G]o to [R]eferences [I]mplementations",
     },
   },
 }
