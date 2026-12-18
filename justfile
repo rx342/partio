@@ -1,8 +1,6 @@
 partio := justfile_directory()
 
-[private]
-default:
-    @just --list --unsorted
+set default-list
 
 # Build partio
 [group("utils")]
