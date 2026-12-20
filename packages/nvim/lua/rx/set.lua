@@ -64,9 +64,6 @@ end
 -- Comments in italic
 vim.api.nvim_set_hl(0, "Comment", { italic = true })
 
--- Highlight when yanking (copying) text
---  Try it with `yap` in normal mode
---  See `:help vim.highlight.on_yank()`
 vim.api.nvim_create_autocmd("TextYankPost", {
   desc = "Highlight when yanking (copying) text",
   group = vim.api.nvim_create_augroup(
@@ -74,7 +71,7 @@ vim.api.nvim_create_autocmd("TextYankPost", {
     { clear = true }
   ),
   callback = function()
-    vim.hl.on_yank()
+    vim.hl.hl_op()
     local copy_to_unnamedplus = require("vim.ui.clipboard.osc52").copy("+")
     copy_to_unnamedplus(vim.v.event.regcontents)
     local copy_to_unnamed = require("vim.ui.clipboard.osc52").copy("*")
