@@ -74,9 +74,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "12480c437552fdcfa170cfb50bd7515682bf67a8",
-      "url": "https://codeberg.org/andyg/leap.nvim/archive/12480c437552fdcfa170cfb50bd7515682bf67a8.tar.gz",
-      "hash": "sha256-JGO1UIoSmXRMjXNrbBIsY/6i7ESUqqk2aPgqnVrgtBk="
+      "revision": "dbf9da73d1c70716a674fe3aafd1afa51a11bd23",
+      "url": "https://codeberg.org/andyg/leap.nvim/archive/dbf9da73d1c70716a674fe3aafd1afa51a11bd23.tar.gz",
+      "hash": "sha256-wH/3ocpwX600TZHwXcjKirKgR0cxhhGSl0159rpSdb0="
     },
     "lz.n": {
       "type": "GitRelease",
