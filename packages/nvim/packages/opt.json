@@ -53,10 +53,10 @@
       "version_upper_bound": null,
       "release_prefix": null,
       "submodules": false,
-      "version": "v0.18.0",
-      "revision": "ad76779ed16a648d4ea105916d5704e6bef9b973",
-      "url": "https://api.github.com/repos/nvim-mini/mini.diff/tarball/refs/tags/v0.18.0",
-      "hash": "sha256-ZhCsTAzuVRMbVSWWepsA8qrS1GTPNokm0NxXn3hYEoM="
+      "version": "v0.19.0",
+      "revision": "4f3d8642d263041105a892138cb352b988f38d87",
+      "url": "https://api.github.com/repos/nvim-mini/mini.diff/tarball/refs/tags/v0.19.0",
+      "hash": "sha256-RMeDPn5gbA13prcxwJmXIgFZGDfHcOUyVRBfawaHOP4="
     },
     "mini.icons": {
       "type": "GitRelease",
@@ -69,10 +69,10 @@
       "version_upper_bound": null,
       "release_prefix": null,
       "submodules": false,
-      "version": "v0.18.0",
-      "revision": "1e8763bcefa00868fe466ad0a31517adfe8a5dd7",
-      "url": "https://api.github.com/repos/nvim-mini/mini.icons/tarball/refs/tags/v0.18.0",
-      "hash": "sha256-Lr5/aHSnwfDAidvGTIOfEvp0lNpnp5kFNnIUSssnaOw="
+      "version": "v0.19.0",
+      "revision": "52d0a5038457c8d6b7d69b80301ee834b93b95b0",
+      "url": "https://api.github.com/repos/nvim-mini/mini.icons/tarball/refs/tags/v0.19.0",
+      "hash": "sha256-D5KqY7guWTNNB7XePf2mDIwKGkTLZnpLpJJ5H53ZUr4="
     },
     "mini.indentscope": {
       "type": "GitRelease",
@@ -85,10 +85,10 @@
       "version_upper_bound": null,
       "release_prefix": null,
       "submodules": false,
-      "version": "v0.18.0",
-      "revision": "57b43930053d95f154c7bbcb5d7efe3bf94cb8dc",
-      "url": "https://api.github.com/repos/nvim-mini/mini.indentscope/tarball/refs/tags/v0.18.0",
-      "hash": "sha256-ahA7Ud+f55wpEK7Lp0Zuf1djB8NcIpqmvwFPO2r6EPs="
+      "version": "v0.19.0",
+      "revision": "2aa28fb031ec83167414e6468ca254da6ed47eb4",
+      "url": "https://api.github.com/repos/nvim-mini/mini.indentscope/tarball/refs/tags/v0.19.0",
+      "hash": "sha256-4yJ3zRB5yXFk3cAUurgll6OUjtqU9a+84ZRE09R+cgw="
     },
     "mini.pairs": {
       "type": "GitRelease",
@@ -101,10 +101,10 @@
       "version_upper_bound": null,
       "release_prefix": null,
       "submodules": false,
-      "version": "v0.18.0",
-      "revision": "5c2d07a0cd102e4b38ddfab581b2c2f178816a13",
-      "url": "https://api.github.com/repos/nvim-mini/mini.pairs/tarball/refs/tags/v0.18.0",
-      "hash": "sha256-35ewaDXW5RoQUHns0hVXMw6OTf/BTvKXLd1u/warDSE="
+      "version": "v0.19.0",
+      "revision": "8b638b246a7717d03e8d403a73a94e4a8f496397",
+      "url": "https://api.github.com/repos/nvim-mini/mini.pairs/tarball/refs/tags/v0.19.0",
+      "hash": "sha256-d3e9MvQ4x9Go4oEO7urObs/9QM+Nc+b2hYdQlJmMIa8="
     },
     "mini.statusline": {
       "type": "GitRelease",
@@ -117,10 +117,10 @@
       "version_upper_bound": null,
       "release_prefix": null,
       "submodules": false,
-      "version": "v0.18.0",
-      "revision": "8d9aa3830d881b8e1088334604d56ab04bdbdbc6",
-      "url": "https://api.github.com/repos/nvim-mini/mini.statusline/tarball/refs/tags/v0.18.0",
-      "hash": "sha256-CVebe3F7o7o+qXiEQkngfvmgtGF7dt1u7ALh1bgedzw="
+      "version": "v0.19.0",
+      "revision": "ecb7c38a1af5e146bf5a4541b64482bcc7af7c50",
+      "url": "https://api.github.com/repos/nvim-mini/mini.statusline/tarball/refs/tags/v0.19.0",
+      "hash": "sha256-qLdcosV2OJybm0zPp6plfSi4cTOCNuwlOqTVsb4PkjI="
     },
     "mini.trailspace": {
       "type": "GitRelease",
@@ -133,10 +133,10 @@
       "version_upper_bound": null,
       "release_prefix": null,
       "submodules": false,
-      "version": "v0.18.0",
-      "revision": "4c423d5afcf2df661d77e6d490c17ff1599d23af",
-      "url": "https://api.github.com/repos/nvim-mini/mini.trailspace/tarball/refs/tags/v0.18.0",
-      "hash": "sha256-7qPgRedHWA3IQhshOGjENDBztJA+Q/j+ASpLdf9BQwM="
+      "version": "v0.19.0",
+      "revision": "83a6aacad3761ccb63042f684dbff0fbe7579443",
+      "url": "https://api.github.com/repos/nvim-mini/mini.trailspace/tarball/refs/tags/v0.19.0",
+      "hash": "sha256-dj6rIHbdu3c5bSuECHS4a17hUgJcR5KQTCkbEIxGVdU="
     },
     "neogen": {
       "type": "GitRelease",
@@ -319,10 +319,10 @@
       "version_upper_bound": null,
       "release_prefix": null,
       "submodules": false,
-      "version": "v0.5.4",
-      "revision": "958996023c034dd005284cf8398b0fb040d91fdb",
-      "url": "https://api.github.com/repos/zk-org/zk-nvim/tarball/refs/tags/v0.5.4",
-      "hash": "sha256-UBYkpYssmXVDCRUoMdtwH6GXQPbyGcEUv4FcciBGNkw="
+      "version": "v0.5.5",
+      "revision": "c655069a0d1d698e7085773d4b37bdd1428b4cdf",
+      "url": "https://api.github.com/repos/zk-org/zk-nvim/tarball/refs/tags/v0.5.5",
+      "hash": "sha256-B3vvLrXgxc4zR7rnpaNmNaOuy6HsU0Z++0y5YhtvpLA="
     }
   },
   "version": 8
