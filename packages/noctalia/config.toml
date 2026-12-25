@@ -49,7 +49,7 @@ peek = true
 color = "#BB9AF7"
 
 [shell]
-avatar_path = "~/.local/share/wallpapers/id.png"
+avatar_path = "~/.local/share/wallpapers/home.png"
 telemetry_enabled = false
 setup_wizard_enabled = false
 clipboard_enabled = false
