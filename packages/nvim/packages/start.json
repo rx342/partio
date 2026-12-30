@@ -59,10 +59,10 @@
       "version_upper_bound": null,
       "release_prefix": null,
       "submodules": false,
-      "version": "v1.10.0",
-      "revision": "01bc2aacd51cf9021eb19d048e70ce3dd09f7f93",
-      "url": "https://api.github.com/repos/folke/lazydev.nvim/tarball/v1.10.0",
-      "hash": "sha256-sqtdijEnUZrgp+4GKpetZmenA4hkFNHk/jw57y+25co="
+      "version": "v1.11.0",
+      "revision": "0583847fc59842925555f133113fe920dbce07c8",
+      "url": "https://api.github.com/repos/folke/lazydev.nvim/tarball/refs/tags/v1.11.0",
+      "hash": "sha256-QjcIQxkAOotMKaTS2fOG8P5V+XPYaFx/uG5bER79CTI="
     },
     "leap.nvim": {
       "type": "Git",
@@ -150,10 +150,10 @@
       "version_upper_bound": null,
       "release_prefix": null,
       "submodules": false,
-      "version": "v2.18",
-      "revision": "cb1374f1f3f9717ea91787c54dc11031d673aea5",
-      "url": "https://api.github.com/repos/lervag/vimtex/tarball/refs/tags/v2.18",
-      "hash": "sha256-8AYWjXAzaHJtYs0YEGtKjI52lyyYlpZRhmVOev4Tzs4="
+      "version": "v3.0",
+      "revision": "05846c0129bef5a6f6a1e3d5e6cee78384f8d2c9",
+      "url": "https://api.github.com/repos/lervag/vimtex/tarball/refs/tags/v3.0",
+      "hash": "sha256-lOMUGZDHevZHj1XspXQsiIXeDbaAD0QFGGxtb/K/KRY="
     }
   },
   "version": 8
