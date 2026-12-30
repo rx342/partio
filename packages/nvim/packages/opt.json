@@ -163,9 +163,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "d2e984a303db33cf8575201b6a96e29bf757bbcf",
-      "url": "https://github.com/NeogitOrg/neogit/archive/d2e984a303db33cf8575201b6a96e29bf757bbcf.tar.gz",
-      "hash": "sha256-z9dmwmuVDpskHAZ/sPlC/IxiWEbhWOYsUJZMzEfVbiE="
+      "revision": "cb3e8f74556f816341d5f4525aad596d228d52bd",
+      "url": "https://github.com/NeogitOrg/neogit/archive/cb3e8f74556f816341d5f4525aad596d228d52bd.tar.gz",
+      "hash": "sha256-8L1d/cuVa2We9FQqsf17eAJDLMo8DQRZBzXgKWI8LxQ="
     },
     "no-neck-pain.nvim": {
       "type": "GitRelease",
@@ -178,10 +178,10 @@
       "version_upper_bound": null,
       "release_prefix": null,
       "submodules": false,
-      "version": "v3.0.8",
-      "revision": "c8fd09491f66be7b8efb7e95d56ed587e2028bff",
-      "url": "https://api.github.com/repos/shortcuts/no-neck-pain.nvim/tarball/refs/tags/v3.0.8",
-      "hash": "sha256-30/r9eK124Q85sX3TR8p03pXpXVoGnRpwsKvojHf2Ww="
+      "version": "v3.0.9",
+      "revision": "196f6a32c725e1d188f56ee6654b2edfe4120da5",
+      "url": "https://api.github.com/repos/shortcuts/no-neck-pain.nvim/tarball/refs/tags/v3.0.9",
+      "hash": "sha256-Y7xG+mS67NIqORHXkcMYacS6g9upEFhrc/lWp+YYnLE="
     },
     "nui.nvim": {
       "type": "GitRelease",
@@ -303,10 +303,10 @@
       "version_upper_bound": null,
       "release_prefix": null,
       "submodules": false,
-      "version": "v14.0.2",
-      "revision": "d8bd4cc258fdbe2bad71a383d390a96c80ecb628",
-      "url": "https://api.github.com/repos/mikavilpas/yazi.nvim/tarball/refs/tags/v14.0.2",
-      "hash": "sha256-jHvnxupr5EkF0LzznEtyHLzqQPc7yoDwP/EKLmhkYGI="
+      "version": "v14.0.3",
+      "revision": "7620812e4f5e0b6430ad790dffaba87d6997a3ed",
+      "url": "https://api.github.com/repos/mikavilpas/yazi.nvim/tarball/refs/tags/v14.0.3",
+      "hash": "sha256-uaeSkk8pfSnX7HIKa++N9RX+0Mz4hIJGPBYVCE5YXsA="
     },
     "zk-nvim": {
       "type": "GitRelease",

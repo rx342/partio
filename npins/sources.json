@@ -17,8 +17,8 @@
       "type": "Channel",
       "name": "nixpkgs-unstable",
       "artifact": "nixexprs.tar.xz",
-      "url": "https://releases.nixos.org/nixpkgs/nixpkgs-27.05pre1144026.1e69be93f906/nixexprs.tar.xz",
-      "hash": "sha256-TqYGLvvevR9E1EF4SG3Juq2yTNZ3bhzbSDR5BchNoX4="
+      "url": "https://releases.nixos.org/nixpkgs/nixpkgs-27.05pre1154723.6c59ec34264d/nixexprs.tar.xz",
+      "hash": "sha256-TCCrZ8vZRnbCveyCF71evAC2beA7xWrMerIglfLyb3I="
     },
     "noctalia": {
       "type": "GitRelease",
@@ -45,9 +45,9 @@
       },
       "branch": "main",
       "submodules": false,
-      "revision": "d1b4bafa9e3157c760b7c2240865d8fba6746240",
-      "url": "https://github.com/nushell/nu_scripts/archive/d1b4bafa9e3157c760b7c2240865d8fba6746240.tar.gz",
-      "hash": "sha256-OBcOX0bLiGwy45VzYAidfyvB93xbQFxx8iVtxCWWfmc="
+      "revision": "81ce303c546dd28ab8850bae12ddcd3d31a19d73",
+      "url": "https://github.com/nushell/nu_scripts/archive/81ce303c546dd28ab8850bae12ddcd3d31a19d73.tar.gz",
+      "hash": "sha256-gp6qBSgWrT0WaPOT1/g3ILhlBp3+aR2Q38p6z7T8Hws="
     },
     "wrapper-manager": {
       "type": "Git",
